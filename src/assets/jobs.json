@@ -1,0 +1,51 @@
+
+   [
+    {
+      "id": 1,
+      "title": "frontend developer",
+      "salary": "$80,000 - $100,000",
+      "company": "Tech Solutions",
+      "location": "New York, NY",
+      "description": "Develop and maintain web applications. We are looking for a skilled Frontend Developer to join our team and help create engaging user experiences. This is an exciting opportunity to work with a dynamic group of professionals."
+    },
+    {
+      "id": 2,
+      "title": "senior react engineer",
+      "salary": "$100,000 - $120,000",
+      "company": "Data Insights",
+      "location": "San Francisco, CA",
+      "description": "Analyze data to provide business insights. We are seeking a Senior React Engineer to join our team and help build cutting-edge web applications. This is an exciting opportunity to work with a talented group of professionals in a dynamic environment."
+    },
+    {
+      "id": 3,
+      "title": "react native product manager",
+      "salary": "$90,000 - $110,000",
+      "company": "Innovatech",
+      "location": "Austin, TX",
+      "description": "Lead product development from conception to launch. We are seeking a skilled Product Manager with experience in React Native to oversee our mobile app projects. This is an exciting opportunity to work with a dynamic team and drive innovation."
+    },
+    {
+      "id": 4,
+      "title": "UX Designer",
+      "salary": "$70,000 - $90,000",
+      "company": "Creative Minds",
+      "location": "Remote",
+      "description": "Design user-friendly interfaces and experiences. We are looking for a talented UX Designer to join our remote team. and create intuitive designs that enhance user satisfaction. its a great opportunity to work with a dynamic group of professionals."
+    },
+    {
+      "id": 5,
+      "title": "DevOps Engineer",
+      "salary": "$80,000 - $100,000",
+      "company": "CloudNet",
+      "location": "Seattle, WA",
+      "description": "Maintain and improve cloud infrastructure.and deployment pipelines. for scalability and reliability. we are looking for a skilled DevOps Engineer to join our team."
+    },
+    {
+      "id": 5,
+      "title": "product manager",
+      "salary": "$80,000 - $85,000",
+      "company": "dynastic",
+      "location": "Seattle, WA",
+      "description": "Oversee product development and strategy. We are seeking a talented Product Manager to lead our product initiatives and drive growth. we are looking for a skilled DevOps Engineer to join our team."
+    }
+  ]
